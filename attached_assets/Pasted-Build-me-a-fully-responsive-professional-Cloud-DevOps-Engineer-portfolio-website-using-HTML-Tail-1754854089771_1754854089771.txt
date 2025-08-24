@@ -1,0 +1,122 @@
+Build me a fully responsive, professional Cloud & DevOps Engineer portfolio website using HTML, Tailwind CSS, and JavaScript (React optional if you want). It should be ready for deployment on GitHub Pages with all my details pre-filled, not placeholders.
+
+Brand & Identity
+Name: Priyal Patil
+
+Title: Cloud & DevOps Engineer
+
+Tagline: Automating the Cloud, One Pipeline at a Time
+
+Theme: Modern, clean, tech-inspired.
+
+Color palette: Blues + accents of teal and white, with a dark/light mode toggle.
+
+Site Structure & Content
+1. Header & Navigation
+
+Sticky navigation with smooth scrolling to: Home, About, Skills, Projects, Experience, Blog, Contact.
+
+Dark/light mode toggle.
+
+2. Hero Section
+
+Large, bold heading: "Hi, I’m Priyal Patil"
+
+Subheading: "Cloud & DevOps Engineer specializing in automation, observability, and cloud migrations."
+
+Short intro paragraph:
+
+With hands-on experience in Azure and AWS, I design and implement robust CI/CD pipelines, optimize infrastructure, and drive efficiency through automation. I enjoy building scalable, secure, and well-monitored systems that empower businesses to innovate faster.
+
+Add a background animation (clouds, network connections, or terminal typing effect).
+
+Call-to-action buttons: "View My Work" and "Download Resume".
+
+3. About Me
+
+Heading: "About Me"
+
+Text:
+
+I’m a Cloud & DevOps Engineer with experience across cloud platforms, networking, observability, and automation. Over the years, I’ve worked with tools like Splunk, Bitbucket, Azure DevOps, and Jenkins, implementing solutions that streamline deployments and improve system reliability.
+
+I’ve handled projects ranging from complex VNet configurations to end-to-end database migrations in Azure. I’m passionate about problem-solving, continuous improvement, and bridging the gap between development and operations.
+
+4. Skills
+
+Categorized with badges:
+
+Cloud Platforms: Azure, AWS
+
+DevOps Tools: Bitbucket, Git, Azure DevOps, Jenkins
+
+Monitoring & Logging: Splunk, Dynatrace (theoretical knowledge)
+
+Databases: MySQL, MariaDB
+
+Networking: Azure VNet, subnets, firewalls, NSGs
+
+Scripting & Automation: PowerShell, Bash, Python (basics)
+
+Others: DNS configuration, CI/CD best practices
+
+5. Projects (Grid of cards with images, short description, and "Read More" links to GitHub or detailed pages)
+
+Azure Databricks Private Networking POC – Implemented Databricks workspace within a single VNet with private access to MySQL, SQL Server (VM), and Blob Storage. Configured NSGs, subnets, and firewall rules.
+
+MariaDB to MySQL Migration in Azure – Migrated production MariaDB (EOL) to MySQL Flexible Server with internal DNS, replication, and minimal downtime.
+
+Azure Sentinel Log Ingestion – Designed pipeline to ingest logs from Azure App Services and Application Insights into Sentinel using Resource Graph queries.
+
+SFTP Automation with PowerShell & WinSCP – Created scheduled scripts for file upload/download with exception handling, JSON logging, and Azure Dashboard integration.
+
+Plex Media Server Setup – Built a personal media server on a Synology NAS for streaming on Toshiba TV with VIDAA OS.
+
+6. Experience (Timeline)
+
+Cloud & DevOps Engineer – Hands-on with Azure/AWS, infrastructure automation, Splunk dashboards, DNS configuration, and application support. Led multiple migration projects and automation initiatives.
+
+Application Support Engineer – Supported production environments, optimized deployments, implemented monitoring solutions, and improved incident resolution times.
+
+7. Blog Section (static demo with 2-3 sample posts to show layout)
+
+“5 Lessons from Migrating MariaDB to MySQL in Azure”
+
+“How to Set Up Private Networking for Azure Databricks”
+
+“Automating SFTP Transfers with PowerShell”
+
+8. Contact Section
+
+Contact form (Formspree or EmailJS)
+
+Social icons: LinkedIn, GitHub
+
+Email: clickable mailto: link
+
+9. Footer
+
+Minimal design, copyright © Priyal Patil.
+
+Design & Technical Requirements
+Mobile-first, fully responsive.
+
+Tailwind CSS for styling, Framer Motion/AOS for animations.
+
+Smooth page transitions and hover effects.
+
+All text pre-filled from above; no “Lorem Ipsum.”
+
+Code clean, modular, and commented.
+
+Deployment
+Output as static site ready to upload to GitHub Pages.
+
+Include README with setup instructions.
+
+Bonus Features
+Filterable projects by category (Cloud, Automation, Monitoring, Personal).
+
+Resume download as PDF from header.
+
+Dark/light mode toggle.

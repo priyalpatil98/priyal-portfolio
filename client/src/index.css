@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(210, 25%, 7.8431%);
+  --card: hsl(180, 6.6667%, 97.0588%);
+  --card-foreground: hsl(210, 25%, 7.8431%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(210, 25%, 7.8431%);
+  --primary: hsl(220, 91%, 56%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --primary-50: hsl(214, 100%, 97%);
+  --primary-500: hsl(217, 91%, 60%);
+  --primary-600: hsl(221, 83%, 53%);
+  --primary-700: hsl(224, 76%, 48%);
+  --primary-800: hsl(226, 71%, 40%);
+  --primary-900: hsl(224, 64%, 33%);
+  --secondary: hsl(210, 25%, 7.8431%);
+  --secondary-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(240, 1.9608%, 90%);
+  --muted-foreground: hsl(210, 25%, 7.8431%);
+  --accent: hsl(211.5789, 51.3514%, 92.7451%);
+  --accent-foreground: hsl(203.8863, 88.2845%, 53.1373%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(201.4286, 30.4348%, 90.9804%);
+  --input: hsl(200, 23.0769%, 97.4510%);
+  --ring: hsl(202.8169, 89.1213%, 53.1373%);
+  --teal-300: hsl(172, 66%, 72%);
+  --teal-500: hsl(173, 80%, 40%);
+  --teal-600: hsl(175, 84%, 32%);
+  --slate-50: hsl(210, 40%, 98%);
+  --slate-100: hsl(210, 40%, 96%);
+  --slate-200: hsl(214, 32%, 91%);
+  --slate-300: hsl(213, 27%, 84%);
+  --slate-400: hsl(215, 20%, 65%);
+  --slate-500: hsl(215, 16%, 47%);
+  --slate-600: hsl(215, 19%, 35%);
+  --slate-700: hsl(215, 25%, 27%);
+  --slate-800: hsl(217, 33%, 17%);
+  --slate-900: hsl(222, 47%, 11%);
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: hsl(222, 47%, 11%);
+  --foreground: hsl(200, 6.6667%, 91.1765%);
+  --card: hsl(217, 33%, 17%);
+  --card-foreground: hsl(0, 0%, 85.0980%);
+  --popover: hsl(222, 47%, 11%);
+  --popover-foreground: hsl(200, 6.6667%, 91.1765%);
+  --primary: hsl(217, 91%, 60%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --primary-400: hsl(217, 91%, 60%);
+  --secondary: hsl(195, 15.3846%, 94.9020%);
+  --secondary-foreground: hsl(210, 25%, 7.8431%);
+  --muted: hsl(0, 0%, 9.4118%);
+  --muted-foreground: hsl(210, 3.3898%, 46.2745%);
+  --accent: hsl(217, 33%, 17%);
+  --accent-foreground: hsl(217, 91%, 60%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(215, 16%, 20%);
+  --input: hsl(217, 33%, 17%);
+  --ring: hsl(202.8169, 89.1213%, 53.1373%);
+  --slate-50: hsl(210, 40%, 2%);
+  --slate-100: hsl(210, 40%, 4%);
+  --slate-200: hsl(214, 32%, 9%);
+  --slate-300: hsl(213, 27%, 16%);
+  --slate-400: hsl(215, 20%, 35%);
+  --slate-500: hsl(215, 16%, 53%);
+  --slate-600: hsl(215, 19%, 65%);
+  --slate-700: hsl(215, 25%, 73%);
+  --slate-800: hsl(217, 33%, 83%);
+  --slate-900: hsl(222, 47%, 89%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground transition-colors duration-300;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .cloud {
+    background: linear-gradient(45deg, hsl(214, 100%, 97%), hsl(185, 96%, 90%));
+    border-radius: 50px;
+    position: relative;
+  }
+
+  .dark .cloud {
+    background: linear-gradient(45deg, hsl(217, 33%, 17%), hsl(217, 33%, 20%));
+  }
+
+  .cloud:before {
+    content: '';
+    position: absolute;
+    background: linear-gradient(45deg, hsl(214, 100%, 97%), hsl(185, 96%, 90%));
+    border-radius: 50px;
+  }
+
+  .dark .cloud:before {
+    background: linear-gradient(45deg, hsl(217, 33%, 17%), hsl(217, 33%, 20%));
+  }
+
+  .network-line {
+    background: linear-gradient(90deg, transparent, hsl(217, 91%, 60%), transparent);
+    animation: pulse 2s infinite;
+  }
+
+  .typing-animation {
+    border-right: 2px solid hsl(217, 91%, 60%);
+    animation: blink-caret 1s step-end infinite;
+  }
+
+  @keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: hsl(217, 91%, 60%); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .animate-bounce-slow {
+    animation: bounce 3s infinite;
+  }
+}
